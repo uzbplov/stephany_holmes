@@ -1,0 +1,117 @@
+@import "basic/_vars.css";
+@import "basic/_fonts.css";
+@import "components/_header.css";
+@import "components/_section.css";
+
+body {
+    background-color: var(--Deep_Void);
+    font-family: 'Montserrat';
+
+
+}
+
+.hero {
+    min-width: 1400px;
+    min-height: 598px;
+    background-color: var(--Royal_Night);
+    border-radius: 20px;
+}
+
+.hero__text {
+    padding: 40px 0 0 40px;
+    color: var(--Lavender_Mist);
+    font-family: "Montserrat", sans-serif;
+    max-width: 900px;
+
+}
+
+
+
+.hero__title {
+    font-size: 80px;
+    font-weight: 500;
+
+}
+
+.hero__image {
+    display: flex;
+    margin-top: 150px;
+
+
+}
+
+.hero__text-down {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+
+}
+
+.home__subtext {
+    display: flex;
+    align-items: end;
+    color: var(--Lavender_Mist);
+}
+
+
+
+
+
+
+
+.photo {
+    width: 660px;
+    height: 600px;
+    margin-left: 20px;
+
+}
+
+.case-study {
+    background-image: url('/images/case-study-light.png');
+    width: 1400px;
+    height: 598px;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+
+.case-study__inner {
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.case-study__title {
+    font-size: 15px;
+    margin-bottom: 16px;
+
+}
+
+.case-study__name {
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    
+}
+.case-study__content{
+margin: 40px 40px;
+text-align: end;
+
+}
+.case-study__blocks-block_element{
+    border: 1px solid var(--Deep_Void);
+    color: var(--Deep_Void);
+    border-radius: 20px;
+    padding: 8px 14px;
+}
+.case-study__paragraph{
+    margin-top: 230px;
+    margin-bottom: 32px;
+    max-width: 500px;
+}
+.case-study__blocks-block_element_purple{
+    border: 1px solid var(--Deep_Void);
+    color: var(--Deep_Void);
+    border-radius: 20px;
+    padding: 8px 14px;
+    display: flex;
+}

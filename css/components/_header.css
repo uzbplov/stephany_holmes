@@ -1,0 +1,61 @@
+.container{
+max-width: 1430px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+header{
+    display: flex;
+    box-sizing: border-box;
+    background-color: var(--Royal_Night);
+    padding: 20px 36px;
+    justify-content: space-between;
+    max-height: 78px;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+    border-radius: 15px;
+    margin: 20px 0;
+
+}
+
+.header__links {
+    display: flex;
+    gap: 24px;
+
+}
+
+ span{
+
+     font-family: 'Georgia';
+    font-style: italic;
+    background:  linear-gradient(90deg, #8338ec 0%, #b923ff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+ }
+
+
+.header__link{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+}
+
+.header__link a{
+    color: var(--Lavender_Mist);
+}
+
+.header__btn{
+    border: 1px solid var(--Lavender_Mist);
+    max-height: 37px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 20px;
+    color: var(--Lavender_Mist);
+    font-size: 14px;
+    font-weight: 500;
+}
